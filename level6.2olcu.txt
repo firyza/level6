@@ -1,0 +1,73 @@
+#include <iostream>
+using namespace std;
+
+void cem2D() {
+    int a[3][3] = {
+        {1, 2, 3},
+        {4, 5, 6},
+        {7, 8, 9}
+    };
+
+    int s = 0;
+    for (int i = 0; i < 3; i++)
+        for (int j = 0; j < 3; j++)
+            s += a[i][j];
+
+    cout << "Cem: " << s << endl;
+}
+
+void hasil2D() {
+    int a[3][3] = {
+        {1, 2, 3},
+        {4, 5, 6},
+        {7, 8, 9}
+    };
+
+    int h = 1;
+    for (int i = 0; i < 3; i++)
+        for (int j = 0; j < 3; j++)
+            h *= a[i][j];
+
+    cout << "Hasil: " << h << endl;
+}
+
+void max2D() {
+    int a[3][3] = {
+        {1, 2, 3},
+        {4, 5, 6},
+        {7, 8, 9}
+    };
+
+    int mx = a[0][0];
+    for (int i = 0; i < 3; i++)
+        for (int j = 0; j < 3; j++)
+            if (a[i][j] > mx)
+                mx = a[i][j];
+
+    cout << "Max: " << mx << endl;
+}
+
+void min2D() {
+    int a[3][3] = {
+        {1, 2, 3},
+        {4, 5, 6},
+        {7, 8, 9}
+    };
+
+    int mn = a[0][0];
+    for (int i = 0; i < 3; i++)
+        for (int j = 0; j < 3; j++)
+            if (a[i][j] < mn)
+                mn = a[i][j];
+
+    cout << "Min: " << mn << endl;
+}
+
+int main() {
+    cem2D();
+    hasil2D();
+    max2D();
+    min2D();
+
+    return 0;
+}
